@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
 }
+
 .glavar {
     display: flex;
     justify-content: space-between;
@@ -9,24 +10,29 @@
     padding: 15px 50px;
     background-color: #F1DFD5;
 }
+
 .div1 {
     display: flex;
     align-items: center;
     gap: 30px;
 }
+
 .div1 img {
     padding-right: 60px;
 }
+
 .div2 {
     display: flex;
     align-items: center;
     gap: 40px;
 }
+
 .dv1 {
     display: flex;
     align-items: center;
     margin-top: -4.7px;
 }
+
 .im1 {
     margin-right: -50px;
     margin-left: 50px;
@@ -38,8 +44,108 @@
     color: white;
     border: 2px solid white;
 }
+
 .hd1:hover {
     background-color: white;
     color: black;
     border: 2px solid black;
+}
+
+.glavar2 {
+    background-color: #F1DFD5;
+    padding-top: 80px;
+    padding-bottom: 90px;
+}
+.div3 {
+    text-align: center;
+    line-height: 1.2;
+}
+.hd2 {
+    font-size: 60px;
+    margin-bottom: 1%;
+}
+.p1 {
+    line-height: 1.5;
+}
+.im2 {
+    position: relative;
+    left: 100px;
+    bottom: -20px;
+    width: 50px;
+}
+.im3 {
+    position: relative;
+    left: 66%;
+    top: 24px;
+    width: 60px;
+}
+.im4 {
+    position: relative;
+    top: 48px;
+    left: 13%;
+    width: 35px;
+}
+.im5 {
+    position: relative;
+    top: 125px;
+    left: 80px;
+    width: 30px;
+}
+.im6 {
+    position: relative;
+    top: 170px;
+    left: 150px;
+    width: 35px;
+}
+.im7 {
+    position: relative;
+    top: 250px;
+    left: 50px;
+    width: 35px;
+}
+.im8 {
+    position: relative;
+    left: 60%;
+    top: 40px;
+    width: 30px;
+}
+.im9 {
+    position: relative;
+    left: 45%;
+    top: 135px;
+    width: 40px;
+}
+.im10 {
+     position: relative;
+    left: 50%;
+    top: 170px;
+    width: 35px;
+}
+.im11 {
+    position: relative;
+    left: 55%;
+    top: 300px;
+    width: 35px;
+}
+.dv2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-top: 10px;
+}
+.dv3 {
+    display: flex;
+    align-items: center;
+    padding: 5px 15px;
+    background-color: white;
+    color: black;
+    gap: 10px;
+    font-weight: 700;
+    border: 2px solid black;
+}
+.p2 {
+    padding: 11px 15px;
+    background-color: black;
+    color: white;
 }
