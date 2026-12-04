@@ -322,3 +322,26 @@
     left: 26px;
     top: 252px;
 }
+
+.glavar3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 50px;
+    background-color: #C3E3FB;
+}
+
+.dv7 {
+    text-align: center;
+}
+
+.dv7 h1 {
+    font-size: 30px;
+    color: #444444;
+}
+
+.dv7 h4 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #444444;
+}
