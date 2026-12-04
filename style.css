@@ -122,7 +122,7 @@
 
 .im9 {
     position: relative;
-    left: 45%;
+    left: 46%;
     top: 135px;
     width: 40px;
 }
@@ -562,4 +562,135 @@
 .hd4:hover {
     background-color: white;
     color: black;
+}
+
+.glavar6 {
+    display: flex;
+    padding: 60px 90px;
+}
+
+.div16 {
+    width: 553px;
+}
+
+.div17 {
+    width: 241px;
+}
+
+.div18 {
+    width: 197px;
+}
+
+.dv17 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.i {
+    width: 22px;
+}
+
+.dv17 h4 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.div17 h4 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.div18 h4 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.div19 h4 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.div16>p {
+    width: 315px;
+    margin-top: 28px;
+    font-size: 15px;
+    line-height: 1.1;
+}
+
+.dv18 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 315px;
+    height: 43px;
+    margin-top: 18px;
+    padding: 0 5px 0 12px;
+    box-sizing: border-box;
+    border: 1px solid #1E1E1E;
+    border-radius: 10px;
+}
+
+.dv18 input {
+    width: 150px;
+    border: none;
+    font-size: 14px;
+}
+
+.dv18 button {
+    width: 90px;
+    height: 34px;
+    background-color: #88C8FF;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.div17 h4 {
+    margin-bottom: 14px;
+}
+
+.div18 h4 {
+    margin-bottom: 14px;
+}
+
+.div19 h4 {
+    margin-bottom: 14px;
+}
+
+.div17 p {
+    margin-bottom: 23px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #555555;
+}
+
+.div18 p {
+    margin-bottom: 23px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #555555;
+}
+
+.dv19 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.dv19 p {
+    font-size: 15px;
+    color: #1E1E1E;
+}
+
+.im1 {
+    width: 24px;
+    height: 24px;
+}
+
+.im2 {
+    width: 24px;
+    height: 24px;
 }
