@@ -234,7 +234,6 @@
     justify-content: center;
     align-items: center;
     text-align: center;
-    font-size: 12px;
 }
 
 .im18 {
@@ -282,4 +281,44 @@
 
 .div7 h1 {
     font-size: 40px;
+}
+
+.div8 {
+    position: relative;
+    width: 450px;
+    height: 330px;
+    background-color: #E3B8A0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.in1 {
+    position: absolute;
+    width: 178px;
+    left: 0;
+    top: 0;
+}
+
+.in2 {
+    position: absolute;
+    width: 132px;
+    height: 132px;
+    left: 154px;
+    top: 97px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.in3 {
+    position: absolute;
+    width: 182px;
+    left: 246px;
+    top: 28px;
+}
+
+.in4 {
+    position: absolute;
+    width: 180px;
+    left: 26px;
+    top: 252px;
 }
